@@ -48,3 +48,35 @@ This is a bounded LLM workflow, not a fully autonomous ad buyer. It does not pub
 - Creative image generation and poster exports
 - Campaign performance import and experiment analytics
 - Client-ready PDF proposals and human approval workflow
+
+
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_App-FF4B4B?style=for-the-badge&logo=streamlit)](https://adcraft-ai-lab.streamlit.app/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-Workflow-8A2BE2?style=for-the-badge)
+![Groq](https://img.shields.io/badge/Groq-AI_Inference-F55036?style=for-the-badge)
+![Marketing](https://img.shields.io/badge/Marketing-Automation-FFA500?style=for-the-badge)
+
+
+
+
+## Application Preview
+
+### Campaign Dashboard
+![Dashboard](assets/dashboard.png)
+
+### Campaign Strategy
+![Strategy](assets/strategy.png)
+
+### Creative Studio
+![Creatives](assets/creatives.png)
+
+### Campaign Calendar
+![Calendar](assets/calendar.png)
+
+### Budget & A/B Experiment Lab
+![Budget](assets/budget.png)
+
+### Brand Guardian
+![Review](assets/review.png)
